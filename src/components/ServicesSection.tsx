@@ -1,9 +1,9 @@
-import { 
-  FileText, 
-  Home, 
-  Car, 
-  Building, 
-  Heart, 
+import {
+  FileText,
+  Home,
+  Car,
+  Building,
+  Heart,
   GraduationCap,
   Shield,
   Briefcase,
@@ -16,60 +16,32 @@ const ServicesSection = () => {
   const services = [
     {
       icon: FileText,
-      title: "Document Applications",
+      title: "E-Governance",
       description: "Apply for birth certificates, death certificates, and other vital documents online.",
-      features: ["Digital verification", "Express processing", "Home delivery"],
+      features: ["PAN Card", "Income Tax Filing"],
       color: "text-primary",
     },
     {
       icon: Home,
-      title: "Property Tax Payment",
+      title: "Banking Services",
       description: "Pay property taxes, view assessments, and download receipts instantly.",
-      features: ["Online payment", "Tax calculator", "Payment history"],
+      features: ["Gold Loan Service", "Account Opening"],
       color: "text-secondary",
     },
     {
       icon: Briefcase,
-      title: "Business Licenses",
+      title: "Payment Services",
       description: "Register your business, apply for licenses, and manage compliance requirements.",
-      features: ["One-stop registration", "Compliance tracking", "Renewal alerts"],
+      features: ["Mobile/DTH Recharge", "UPPCL Bill Payments"],
       color: "text-accent",
     },
-    {
-      icon: Car,
-      title: "Vehicle Registration",
-      description: "Register vehicles, renew licenses, and access driving-related services.",
-      features: ["Digital RC", "License renewal", "Traffic challans"],
-      color: "text-primary",
-    },
-    {
-      icon: Building,
-      title: "Building Permits",
-      description: "Apply for construction permits, track approvals, and ensure compliance.",
-      features: ["Plan approval", "Inspection scheduling", "Compliance certificates"],
-      color: "text-secondary",
-    },
-    {
-      icon: Heart,
-      title: "Healthcare Services",
-      description: "Access public health services, book appointments, and manage health records.",
-      features: ["Appointment booking", "Health records", "Vaccination certificates"],
-      color: "text-accent",
-    },
-    {
-      icon: GraduationCap,
-      title: "Education Services",
-      description: "School admissions, scholarship applications, and academic certificate services.",
-      features: ["Online admissions", "Scholarship portal", "Certificate verification"],
-      color: "text-primary",
-    },
-    {
-      icon: Shield,
-      title: "Social Security",
-      description: "Apply for social security benefits, pensions, and welfare schemes.",
-      features: ["Benefit applications", "Status tracking", "Direct transfers"],
-      color: "text-secondary",
-    },
+    // {
+    //   icon: Car,
+    //   title: "Earn More",
+    //   description: "Register vehicles, renew licenses, and access driving-related services.",
+    //   features: ["Sahaj Bazaar"],
+    //   color: "text-primary",
+    // },
   ];
 
   return (
@@ -77,16 +49,16 @@ const ServicesSection = () => {
       <div className="container px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            Comprehensive Government Services
+            Our Services
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Access all government services from a single platform. Fast, secure, and available 24/7.
+            Fast, secure, and always available—offering banking, loan processing, mobile/DTH recharge, and bill payment services to keep your business running 24/7.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 xl:grid-cols-3 gap-6">
           {services.map((service, index) => (
-            <Card 
+            <Card
               key={service.title}
               className="hover:shadow-elegant transition-all duration-300 scale-hover fade-in border-0 shadow-sm"
               style={{ animationDelay: `${index * 0.1}s` }}
@@ -101,7 +73,7 @@ const ServicesSection = () => {
                 <p className="text-muted-foreground mb-4 text-sm leading-relaxed">
                   {service.description}
                 </p>
-                
+
                 <div className="space-y-2 mb-6">
                   {service.features.map((feature) => (
                     <div key={feature} className="flex items-center text-sm text-muted-foreground">

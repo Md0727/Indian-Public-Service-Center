@@ -84,7 +84,7 @@ const NewsUpdatesSection = () => {
   };
 
   return (
-    <section id="news" className="py-20 bg-background">
+    <section id="news" className="bg-background">
       <div className="container px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
@@ -172,29 +172,6 @@ const NewsUpdatesSection = () => {
             </Card>
           ))}
         </div>
-
-        {/* Newsletter Subscription */}
-        <Card className="gradient-primary text-primary-foreground">
-          <CardContent className="p-8 text-center">
-            <h3 className="text-2xl font-bold mb-4">Stay Updated</h3>
-            <p className="text-primary-foreground/90 mb-6 max-w-2xl mx-auto">
-              Subscribe to our newsletter and never miss important updates, new service launches, 
-              or policy changes that matter to you.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-4 max-w-md mx-auto">
-              <Input 
-                type="email" 
-                placeholder="Enter your email address"
-                className="bg-white text-foreground border-0"
-              />
-              <Button 
-                className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold px-6 w-full sm:w-auto"
-              >
-                Subscribe
-              </Button>
-            </div>
-          </CardContent>
-        </Card>
       </div>
     </section>
   );

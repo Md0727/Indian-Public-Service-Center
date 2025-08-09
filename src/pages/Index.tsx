@@ -15,20 +15,21 @@ const Index = () => {
       <Header />
       
       {/* Main Content Layout */}
-      <div className="flex flex-col lg:flex-row">
-        {/* Animated Sidebar - Full height on desktop, horizontal on mobile */}
-        <div className="lg:w-1/3 xl:w-1/4 lg:sticky lg:top-16 lg:h-screen">
+      <div className="w-full lg:top-16 lg:h-screen">
           <AnimatedSidebar />
         </div>
+      <div className="flex flex-col lg:flex-row">
+        {/* Animated Sidebar - Full height on desktop, horizontal on mobile */}
+        
         
         {/* Main Content Area */}
         <div className="flex-1">
           <main>
+            <HowItWorksSection />
             <HeroSection />
             <ServicesSection />
             <KeyFeaturesSection />
-            <HowItWorksSection />
-            <DepartmentLinksSection />
+            {/* <DepartmentLinksSection /> */}
             <NewsUpdatesSection />
             <CitizenSupportSection />
           </main>

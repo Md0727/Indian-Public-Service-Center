@@ -1,8 +1,8 @@
-import { 
-  Facebook, 
-  Twitter, 
-  Instagram, 
-  Linkedin, 
+import {
+  Facebook,
+  Twitter,
+  Instagram,
+  Linkedin,
   Youtube,
   Mail,
   Phone,
@@ -18,12 +18,11 @@ import { Separator } from "@/components/ui/separator";
 
 const Footer = () => {
   const quickLinks = [
-    { name: "Citizen Services", href: "#services" },
-    { name: "Government Departments", href: "#departments" },
-    { name: "Document Applications", href: "#documents" },
-    { name: "Online Payments", href: "#payments" },
-    { name: "Service Status", href: "#tracking" },
-    { name: "Digital Certificates", href: "#certificates" },
+    { name: "Home", href: "#home" },
+    { name: "Services", href: "#services" },
+    { name: "Departments", href: "#departments" },
+    { name: "News & Updates", href: "#new" },
+    { name: "Contact Us", href: "#contact" },
   ];
 
   const aboutLinks = [
@@ -31,14 +30,10 @@ const Footer = () => {
     { name: "Digital India Initiative", href: "#digital-india" },
     { name: "Government Policies", href: "#policies" },
     { name: "Public Grievances", href: "#grievances" },
-    { name: "RTI Portal", href: "#rti" },
-    { name: "Tenders & Notices", href: "#tenders" },
   ];
 
   const supportLinks = [
     { name: "Help Center", href: "#help" },
-    { name: "User Manual", href: "#manual" },
-    { name: "Video Tutorials", href: "#tutorials" },
     { name: "Contact Support", href: "#contact" },
     { name: "Report Issue", href: "#report" },
     { name: "Feedback", href: "#feedback" },
@@ -62,61 +57,40 @@ const Footer = () => {
   return (
     <footer className="bg-background border-t">
       <div className="container px-4">
-        {/* Newsletter Section */}
-        <div className="py-12 border-b">
-          <div className="max-w-2xl mx-auto text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">
-              Stay Connected with Government Updates
-            </h3>
-            <p className="text-muted-foreground mb-6">
-              Get the latest news about new services, policy changes, and important announcements.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center space-y-4 sm:space-y-0 sm:space-x-4">
-              <Input 
-                type="email" 
-                placeholder="Enter your email address"
-                className="max-w-md"
-              />
-              <Button className="bg-primary hover:bg-primary/90 px-8">
-                Subscribe
-              </Button>
-            </div>
-          </div>
-        </div>
-
         {/* Main Footer Content */}
         <div className="py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Government Information */}
           <div>
             <div className="flex items-center space-x-2 mb-6">
               <div className="h-10 w-10 gradient-primary rounded-lg flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-sm">GOV</span>
+                <span className="text-primary-foreground font-bold text-sm">IPSC</span>
               </div>
               <div>
-                <h3 className="font-bold text-lg text-foreground">E-Governance</h3>
-                <p className="text-xs text-muted-foreground">Digital Services Platform</p>
+                <h3 className="font-bold text-lg text-foreground">Indian Public Service Center</h3>
+                <p className="text-xs text-muted-foreground">सुविधा और भरोसा, एक ही छत के नीचे</p>
               </div>
             </div>
             <p className="text-muted-foreground text-sm leading-relaxed mb-6">
-              Empowering citizens with digital access to government services. 
-              Transparent, efficient, and citizen-centric governance for the digital age.
+              Fin-Mintra delivers fast, secure, and reliable access to essential services like banking,
+              loans, mobile/DTH recharges, and bill payments. We bring transparency, efficiency, and citizen-centric
+              solutions to the digital age.
             </p>
-            
+
             {/* Government Seal */}
             <div className="flex items-center space-x-2 mb-4">
               <Shield className="h-5 w-5 text-primary" />
-              <span className="text-sm font-medium text-foreground">Government of India</span>
+              <span className="text-sm font-medium text-foreground">Help Us</span>
             </div>
-            
+
             {/* Contact Information */}
             <div className="space-y-2">
               <div className="flex items-center space-x-2 text-sm text-muted-foreground">
                 <Phone className="h-4 w-4" />
-                <span>+91-11-2345-6789</span>
+                <span>+91-9354040727</span>
               </div>
               <div className="flex items-center space-x-2 text-sm text-muted-foreground">
                 <Mail className="h-4 w-4" />
-                <span>info@egov.gov.in</span>
+                <span>info@fin-mintra.com</span>
               </div>
               <div className="flex items-center space-x-2 text-sm text-muted-foreground">
                 <MapPin className="h-4 w-4" />
@@ -131,7 +105,7 @@ const Footer = () => {
             <ul className="space-y-3">
               {quickLinks.map((link) => (
                 <li key={link.name}>
-                  <a 
+                  <a
                     href={link.href}
                     className="text-muted-foreground hover:text-primary transition-colors text-sm"
                   >
@@ -148,7 +122,7 @@ const Footer = () => {
             <ul className="space-y-3">
               {aboutLinks.map((link) => (
                 <li key={link.name}>
-                  <a 
+                  <a
                     href={link.href}
                     className="text-muted-foreground hover:text-primary transition-colors text-sm flex items-center"
                   >
@@ -166,7 +140,7 @@ const Footer = () => {
             <ul className="space-y-3 mb-6">
               {supportLinks.map((link) => (
                 <li key={link.name}>
-                  <a 
+                  <a
                     href={link.href}
                     className="text-muted-foreground hover:text-primary transition-colors text-sm"
                   >
@@ -244,8 +218,8 @@ const Footer = () => {
               <span className="text-sm font-medium text-foreground">Security Notice</span>
             </div>
             <p className="text-xs text-muted-foreground leading-relaxed">
-              This is an official Government website. Your data is protected with bank-grade security. 
-              Never share your login credentials with anyone. Report suspicious activities immediately.
+              This is an official Fin-Mintra platform. Your transactions and personal data are safeguarded with bank-grade encryption.  <br></br>
+              Never share your login credentials with anyone. Report any suspicious activity to our support team immediately.
             </p>
           </div>
         </div>

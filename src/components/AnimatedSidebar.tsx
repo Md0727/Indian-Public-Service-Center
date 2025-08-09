@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react";
 import { ChevronLeft, ChevronRight, Play, Pause } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import smartCityImage from "@/assets/smart-city-services.jpg";
-import digitalDocsImage from "@/assets/digital-documents.jpg";
+import digitalDocuments from "@/assets/digital-documents.png";
+import serversImage from "@/assets/services.png";
 import citizenPortalImage from "@/assets/citizen-portal.jpg";
 import governmentDeptImage from "@/assets/government-departments.jpg";
 
@@ -13,23 +13,23 @@ const AnimatedSidebar = () => {
 
   const slides = [
     {
-      image: smartCityImage,
-      title: "Smart City Initiatives",
-      description: "Experience the future of urban living with our integrated smart city solutions and digital infrastructure.",
-    },
-    {
-      image: digitalDocsImage,
-      title: "Digital Documentation",
+      image: serversImage,
+      title: "BANKING",
       description: "Streamlined document processing with paperless workflows and instant digital verification.",
     },
     {
+      image: digitalDocuments,
+      title: "RECHARGE",
+      description: "Experience the future of urban living with our integrated smart city solutions and digital infrastructure.",
+    },
+    {
       image: citizenPortalImage,
-      title: "Citizen Service Portal",
+      title: "LOAN",
       description: "One-stop platform for all government services, accessible 24/7 from anywhere.",
     },
     {
       image: governmentDeptImage,
-      title: "Government Departments",
+      title: "BILL PAYMENT",
       description: "Modernized department operations with enhanced citizen engagement and transparency.",
     },
   ];
@@ -60,7 +60,7 @@ const AnimatedSidebar = () => {
   };
 
   return (
-    <div className="relative w-full h-96 lg:h-screen overflow-hidden rounded-lg shadow-elegant">
+    <div className="relative w-full h-96 lg:h-full overflow-hidden rounded-lg shadow-elegant">
       {/* Image Container */}
       <div
         className="relative w-full h-full"
@@ -79,7 +79,7 @@ const AnimatedSidebar = () => {
             <img
               src={slide.image}
               alt={slide.title}
-              className="w-full h-full object-cover"
+              className="w-full h-full"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
           </div>
@@ -133,7 +133,7 @@ const AnimatedSidebar = () => {
         </Button>
 
         {/* Progress Indicators */}
-        <div className="absolute bottom-24 left-6 flex space-x-2">
+        <div className="absolute bottom-24 left-6 mb-12 flex space-x-2">
           {slides.map((_, index) => (
             <button
               key={index}

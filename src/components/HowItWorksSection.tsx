@@ -24,20 +24,6 @@ const HowItWorksSection = () => {
       description: "Fill out digital forms with pre-populated data and upload required documents. Smart validation ensures error-free submissions.",
       details: ["Auto-fill forms", "Document upload", "Instant validation"],
     },
-    {
-      step: 4,
-      icon: Eye,
-      title: "Track Progress",
-      description: "Monitor your application status in real-time with detailed timeline and automatic notifications at each stage.",
-      details: ["Real-time tracking", "Status notifications", "Timeline view"],
-    },
-    {
-      step: 5,
-      icon: Bell,
-      title: "Receive Updates",
-      description: "Get instant notifications when your application is processed. Download certificates and documents directly to your device.",
-      details: ["Instant alerts", "Digital certificates", "Home delivery options"],
-    },
   ];
 
   return (
@@ -59,7 +45,7 @@ const HowItWorksSection = () => {
             {/* Connection Line */}
             <div className="absolute top-16 left-0 right-0 h-0.5 bg-gradient-to-r from-primary via-secondary to-accent opacity-30"></div>
             
-            <div className="grid grid-cols-5 gap-8">
+            <div className="grid grid-cols-3 gap-8">
               {steps.map((step, index) => (
                 <div key={step.step} className="relative">
                   {/* Step Circle */}

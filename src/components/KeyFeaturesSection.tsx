@@ -39,23 +39,23 @@ const KeyFeaturesSection = () => {
   const features = [
     {
       icon: Shield,
-      title: "Secure & Compliant",
-      description: "Bank-grade security with end-to-end encryption and data protection compliance.",
+      title: "Reliable",
+      description: "More than 15 years in business.",
     },
     {
       icon: Smartphone,
-      title: "Mobile-First Design",
-      description: "Optimized for mobile devices with native app experience.",
+      title: "RBI Authorised",
+      description: "Wallet Approved under the PSSA Act, RBI.",
     },
     {
       icon: Globe,
-      title: "Multi-Language Support",
-      description: "Available in multiple regional languages for wider accessibility.",
+      title: "100+ Service Providers",
+      description: "Strong relationships with leading service provider.",
     },
     {
       icon: Zap,
-      title: "Lightning Fast",
-      description: "Optimized infrastructure ensuring quick response times.",
+      title: "High Commission",
+      description: "Industry leading commission and incentives.",
     },
   ];
 
@@ -75,7 +75,7 @@ const KeyFeaturesSection = () => {
   };
 
   return (
-    <section className="py-20 bg-muted/30">
+    <section className="pb-20 bg-muted/30">
       <div className="container px-4">
         {/* Statistics Section */}
         <div className="text-center mb-16">
@@ -86,50 +86,12 @@ const KeyFeaturesSection = () => {
             Our platform serves millions of citizens with reliable, secure, and efficient digital services.
           </p>
         </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20">
-          {stats.map((stat, index) => (
-            <Card 
-              key={stat.label}
-              className="text-center border-0 shadow-sm hover:shadow-elegant transition-all duration-500 scale-hover"
-              style={{ animationDelay: `${index * 0.2}s` }}
-            >
-              <CardContent className="p-8">
-                <div className="w-16 h-16 mx-auto mb-6 gradient-primary rounded-full flex items-center justify-center">
-                  <stat.icon className="h-8 w-8 text-primary-foreground" />
-                </div>
-                
-                <div className="mb-4">
-                  <div className="text-4xl md:text-5xl font-bold text-primary mb-2">
-                    {isVisible ? (
-                      <CountUpAnimation 
-                        end={stat.number} 
-                        duration={2000}
-                        formatNumber={formatNumber}
-                      />
-                    ) : (
-                      "0"
-                    )}
-                    {stat.suffix}
-                  </div>
-                  <h3 className="text-lg font-semibold text-foreground mb-2">
-                    {stat.label}
-                  </h3>
-                  <p className="text-sm text-muted-foreground">
-                    {stat.description}
-                  </p>
-                </div>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
-
         {/* Features Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-0">
           {features.map((feature, index) => (
             <Card 
               key={feature.title}
-              className="border-0 shadow-sm hover:shadow-elegant transition-all duration-300 scale-hover fade-in"
+              className="hover:shadow-elegant rounded-none transition-all duration-300 scale-hover fade-in"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <CardContent className="p-6">

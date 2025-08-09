@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Search, Menu, User, Globe } from "lucide-react";
+import { Search, Menu, User, Globe, LogIn, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
@@ -36,11 +36,11 @@ const Header = () => {
         {/* Logo */}
         <div className="flex items-center space-x-2">
           <div className="h-8 w-8 gradient-primary rounded-lg flex items-center justify-center">
-            <span className="text-primary-foreground font-bold text-sm">GOV</span>
+            <span className="text-primary-foreground font-bold text-sm">IPSC</span>
           </div>
           <div className="hidden sm:block">
-            <h1 className="font-bold text-lg text-primary">E-Governance</h1>
-            <p className="text-xs text-muted-foreground">Digital Services Platform</p>
+            <h1 className="font-bold text-lg text-primary">Indian Public Service Center</h1>
+            <p className="text-xs text-muted-foreground">सुविधा और भरोसा, एक ही छत के नीचे</p>
           </div>
         </div>
 
@@ -62,16 +62,6 @@ const Header = () => {
 
         {/* Search Bar */}
         <div className="flex items-center space-x-4">
-          <div className={`relative ${isSearchFocused ? 'w-64' : 'w-48'} transition-all duration-300 hidden md:block`}>
-            <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-            <Input
-              placeholder="Search services..."
-              className="pl-9 pr-4"
-              onFocus={() => setIsSearchFocused(true)}
-              onBlur={() => setIsSearchFocused(false)}
-            />
-          </div>
-
           {/* Language Selector */}
           <Select defaultValue="en">
             <SelectTrigger className="w-20 hidden sm:flex">
@@ -87,8 +77,14 @@ const Header = () => {
 
           {/* Login Button */}
           <Button variant="default" className="hidden sm:flex items-center space-x-2">
-            <User className="h-4 w-4" />
+            <LogIn className="h-4 w-4" />
             <span>Login</span>
+          </Button>
+
+          {/* Login Button */}
+          <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold px-8 py-4 text-lg">
+            Register Now
+            <ArrowRight className="ml-2 h-5 w-5" />
           </Button>
 
           {/* Mobile Menu */}
@@ -104,7 +100,7 @@ const Header = () => {
                   <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
                   <Input placeholder="Search services..." className="pl-9" />
                 </div>
-                
+
                 <nav className="flex flex-col space-y-2">
                   {navItems.map((item) => (
                     <a

@@ -5,28 +5,28 @@ import { Card, CardContent } from "@/components/ui/card";
 const HeroSection = () => {
   const quickActions = [
     {
+      icon: Search,
+      title: "RECHARGE",
+      description: "Seamless, secure, and instant recharge solutions",
+      href: "#tracking",
+    },
+    {
       icon: FileText,
-      title: "Apply for Documents",
-      description: "Birth certificates, passports, licenses",
+      title: "BANKING SERVICE",
+      description: "Secure and reliable banking solutions,",
       href: "#documents",
     },
     {
       icon: CreditCard,
-      title: "Pay Bills & Taxes",
-      description: "Property tax, utility bills, fines",
+      title: "LOAN",
+      description: "Fast and hassle-free loan processing",
       href: "#payments",
     },
     {
       icon: AlertCircle,
-      title: "Report Issues",
-      description: "Infrastructure, public services",
+      title: "BILL PAYMENTS",
+      description: "Convenient online bill payment",
       href: "#reports",
-    },
-    {
-      icon: Search,
-      title: "Track Applications",
-      description: "Check status of your submissions",
-      href: "#tracking",
     },
   ];
 
@@ -40,13 +40,12 @@ const HeroSection = () => {
         <div className="max-w-4xl mx-auto">
           {/* Main Headlines */}
           <div className="mb-8 fade-in">
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
-              Digital Governance at{" "}
-              <span className="text-accent">Your Fingertips</span>
+            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 mt-6 leading-tight">
+              Discover Fin-Mintra servies that help {" "}
+              <span className="text-accent">you earn more</span>
             </h1>
             <p className="text-xl md:text-2xl mb-8 opacity-90 max-w-3xl mx-auto">
-              Access Government Services 24/7 with our comprehensive e-governance platform. 
-              Simple, secure, and citizen-centric digital solutions.
+              Reliable servers for banking, loans, recharges, and bill payments—all in one place, available 24/7.
             </p>
           </div>
 
@@ -70,15 +69,8 @@ const HeroSection = () => {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-6">
             <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold px-8 py-4 text-lg">
-              Get Started Today
+              Register Now
               <ArrowRight className="ml-2 h-5 w-5" />
-            </Button>
-            <Button 
-              size="lg" 
-              variant="outline" 
-              className="border-white/30 text-white hover:bg-white/10 hover:border-white/50 px-8 py-4 text-lg"
-            >
-              Watch Demo
             </Button>
           </div>
 
